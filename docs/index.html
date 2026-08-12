@@ -56,7 +56,7 @@
         <div class="hero-content">
             <h1 data-aos="fade-up">Explainability in Practice: A Survey of Explainable NLP Across Various Domains</h1>
             <p class="subtitle" data-aos="fade-up" data-aos-delay="100">A Comprehensive Analysis of XNLP Techniques, Applications, and Evaluation Methods</p>
-            <p class="journal" data-aos="fade-up" data-aos-delay="150">Journal of Information Science | SAGE Publications | 2025</p>
+            <p class="journal" data-aos="fade-up" data-aos-delay="150">Preprint &middot; arXiv:2502.00837</p>
             <div class="hero-buttons" data-aos="fade-up" data-aos-delay="200">
                 <a href="../paper/XNLP_Survey.pdf" class="btn btn-primary">
                     <span>📄</span> Read Paper
@@ -75,22 +75,19 @@
         </div>
         <div class="abstract-content" data-aos="fade-up" data-aos-delay="100">
             <p>
-                As Natural Language Processing (NLP) models grow increasingly complex and are deployed in high-stakes domains,
-                the demand for transparency and interpretability has intensified. This survey provides a comprehensive analysis
-                of <strong>Explainable NLP (XNLP)</strong> across diverse application domains, examining how different fields
-                conceptualize, implement, and evaluate explanations.
+                Natural Language Processing (NLP) is now embedded in critical sectors including healthcare, finance, and
+                customer relationship management, where models such as GPT-4o, Gemini, and BERT increasingly inform decisions.
+                This survey examines <strong>explainable NLP (XNLP)</strong> as it is actually deployed, working through seven
+                application domains: medicine, finance, systematic reviews, CRM, chatbots, social and behavioral science, and
+                human resources. For each domain, we ask what kind of explanation the setting needs, which methods are used
+                there, and how they are evaluated.
             </p>
             <p>
-                We analyze XNLP applications in <strong>medicine, finance, customer relationship management, human resources,
-                systematic reviews, social and behavioral science, and conversational AI</strong>. Our cross-domain analysis
-                reveals both common patterns—such as the universal need for building user trust—and critical differences in
-                explainability requirements shaped by regulatory constraints, stakeholder expertise, and risk tolerance.
-            </p>
-            <p>
-                The survey covers explanation techniques from traditional machine learning to large language models, including
-                emerging approaches in <strong>mechanistic interpretability</strong> and <strong>chain-of-thought reasoning</strong>.
-                We propose a framework for domain-adaptive explainability evaluation and identify key challenges and future
-                research directions.
+                A structured cross-domain synthesis contrasts how those requirements diverge. We compare the main explanation
+                method families on scope, evidence of faithfulness, and computational cost, and we propose a two-tier evaluation
+                protocol that separates a shared technical core of metrics from the domain-specific validation layer through
+                which those metrics have to be read. The survey closes with research directions, among them personalized
+                explanations, human-in-the-loop evaluation, and mechanistic interpretability for large language models.
             </p>
         </div>
     </section>
@@ -105,7 +102,7 @@
             <div class="stats-grid">
                 <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
                     <div class="stat-icon">📚</div>
-                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-number" data-target="191">0</div>
                     <div class="stat-label">Papers Reviewed</div>
                 </div>
                 <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
@@ -115,13 +112,13 @@
                 </div>
                 <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="stat-icon">🔧</div>
-                    <div class="stat-number" data-target="15">0</div>
-                    <div class="stat-label">XAI Methods Analyzed</div>
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Method Families Compared</div>
                 </div>
                 <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
                     <div class="stat-icon">📊</div>
-                    <div class="stat-number" data-target="12">0</div>
-                    <div class="stat-label">Evaluation Metrics</div>
+                    <div class="stat-number" data-target="257">0</div>
+                    <div class="stat-label">References</div>
                 </div>
             </div>
         </section>
@@ -190,18 +187,8 @@
                     <canvas id="domainChart"></canvas>
                 </div>
 
-                <!-- Methods Popularity Chart -->
-                <div class="chart-container" data-aos="fade-up" data-aos-delay="100">
-                    <h3>Most Used XAI Methods</h3>
-                    <canvas id="methodsChart"></canvas>
-                </div>
             </div>
 
-            <!-- Domain Requirements Radar -->
-            <div class="chart-container-wide" data-aos="fade-up" data-aos-delay="200">
-                <h3>Domain Requirements Comparison</h3>
-                <canvas id="radarChart"></canvas>
-            </div>
         </section>
     </div>
 
@@ -241,9 +228,9 @@
             <div class="finding-card" data-aos="fade-up" data-aos-delay="300">
                 <h3>📈 Measurable Impact</h3>
                 <p>
-                    Empirical evidence demonstrates explainability's tangible benefits: RETAIN achieves 0.87 AUC in heart failure
-                    prediction with full interpretability; active learning saves 88.5% of screening effort in systematic reviews;
-                    user trust correlates strongly with explanation quality.
+                    Empirical evidence shows transparency need not cost accuracy: RETAIN reaches an AUC of 0.8705 for heart-failure
+                    prediction, on par with an unconstrained RNN, while staying auditable; bias-assessment tools agree with
+                    human reviewers (Cohen&rsquo;s kappa 0.42&ndash;0.48). Sources are cited in the paper.
                 </p>
             </div>
         </div>
@@ -346,7 +333,7 @@
                 <div class="resource-icon">📚</div>
                 <div class="resource-content">
                     <h4>Bibliography</h4>
-                    <p>Complete BibTeX file with 200+ references for your research.</p>
+                    <p>Complete BibTeX file with 250+ references for your research.</p>
                     <a href="https://github.com/mohammadi-hadi/xnlp-survey/blob/main/paper/bibtex/references.bib" class="resource-link">Download BibTeX →</a>
                 </div>
             </div>
@@ -372,13 +359,15 @@
             </div>
             <div class="citation-box" data-aos="fade-up" data-aos-delay="100">
                 <button class="copy-btn" onclick="copyBibtex()">Copy</button>
-                <pre id="bibtex">@article{xnlp_survey_2025,
+                <pre id="bibtex">@misc{mohammadi2025explainability,
   title={Explainability in Practice: A Survey of Explainable {NLP}
          Across Various Domains},
-  author={[Authors]},
-  journal={Journal of Information Science},
+  author={Mohammadi, Hadi and Bagheri, Robert A. and
+          Giachanou, Anastasia and Oberski, Daniel L.},
   year={2025},
-  publisher={SAGE Publications}
+  eprint={2502.00837},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2502.00837}
 }</pre>
             </div>
             <p class="text-center mt-2" style="color: var(--text-secondary);">
@@ -389,8 +378,8 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <p>© 2025 Authors. Licensed under CC BY 4.0.</p>
-        <p>Published in the Journal of Information Science by SAGE Publications.</p>
+        <p>© 2026 The authors. Licensed under CC BY 4.0.</p>
+        <p>Preprint available at <a href="https://arxiv.org/abs/2502.00837" style="color: var(--primary);">arXiv:2502.00837</a>.</p>
         <div class="footer-links">
             <a href="https://github.com/mohammadi-hadi/xnlp-survey">GitHub</a>
             <a href="../paper/XNLP_Survey.pdf">Paper PDF</a>
