@@ -33,21 +33,20 @@ keywords:
   - "large language models"
   - "transparency"
 abstract: >-
-  Natural Language Processing (NLP) has become a cornerstone in many
-  critical sectors, including healthcare, finance, and customer
-  relationship management. The black-box nature of advanced NLP models has
-  created an urgent need for transparency and explainability. This survey
-  provides a comprehensive review of explainable NLP (XNLP) with a focus
-  on practical deployment across domain-specific contexts, examining how
-  explanations can be designed to meet the unique demands of healthcare,
-  finance, customer relationship management, systematic reviews,
-  conversational AI, and beyond. The survey concludes by identifying gaps
-  and future research directions.
+  Structured data tables, taxonomy, tool index, bibliography, and website
+  accompanying the survey "Explainability in Practice: A Survey of
+  Explainable NLP Across Various Domains" (arXiv:2502.00837). The survey
+  works through seven application domains, compares the main explanation
+  method families on scope, evidence of faithfulness, and computational
+  cost, and proposes a two-tier evaluation protocol that separates a
+  shared technical core of metrics from the domain-specific validation
+  layer through which they must be read.
 preferred-citation:
-  type: article
+  type: generic
   title: "Explainability in Practice: A Survey of Explainable NLP Across Various Domains"
   year: 2025
-  journal: "Journal of Information Science"
+  doi: 10.48550/arXiv.2502.00837
+  notes: "arXiv preprint arXiv:2502.00837"
   url: "https://arxiv.org/abs/2502.00837"
   authors:
     - given-names: "Hadi"

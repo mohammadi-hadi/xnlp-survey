@@ -17,7 +17,7 @@
 | **Title**        | Explainability in Practice: A Survey of Explainable NLP Across Various Domains |
 | **Authors**      | Hadi Mohammadi, Robert A. Bagheri, Anastasia Giachanou, Daniel L. Oberski |
 | **Affiliation**  | Utrecht University, The Netherlands |
-| **Venue**        | Journal of Information Science |
+| **Status**       | Preprint |
 | **arXiv**        | [2502.00837](https://arxiv.org/abs/2502.00837) |
 | **Code archive** | [10.5281/zenodo.20091832](https://doi.org/10.5281/zenodo.20091832) (this repository, snapshot v1.0-thesis) |
 
@@ -26,18 +26,17 @@
 
 ## Abstract
 
-Natural Language Processing (NLP) has become a cornerstone in many critical sectors, including healthcare, finance, and customer relationship management. The black-box nature of advanced NLP models has created an urgent need for transparency and explainability. This survey provides a comprehensive review of explainable NLP (XNLP) with a focus on practical deployment across domain-specific contexts, examining how explanations can be designed to meet the unique demands of healthcare, finance, customer relationship management, systematic reviews, conversational AI, and beyond. The survey concludes by identifying gaps and future research directions.
+Natural Language Processing (NLP) is now embedded in critical sectors including healthcare, finance, and customer relationship management, where models such as GPT-4o, Gemini, and BERT increasingly inform decisions. This survey examines explainable NLP (XNLP) as it is actually deployed, working through seven application domains: medicine, finance, systematic reviews, CRM, chatbots, social and behavioral science, and human resources. For each domain, it asks what kind of explanation the setting needs, which methods are used there, and how they are evaluated. A structured cross-domain synthesis contrasts how those requirements diverge, a method-family comparison covers scope, evidence of faithfulness, and computational cost, and a two-tier evaluation protocol separates a shared technical core of metrics from the domain-specific validation layer through which they must be read.
 
 ## Citation
 
 If you use this code or data, please cite **both** the paper and this code archive:
 
 ```bibtex
-@article{mohammadi2025xnlp,
+@misc{mohammadi2025xnlp,
   title         = {Explainability in Practice: A Survey of Explainable NLP Across Various Domains},
   author        = {Mohammadi, Hadi and Bagheri, Robert A. and Giachanou, Anastasia and Oberski, Daniel L.},
   year          = {2025},
-  journal       = {Journal of Information Science},
   eprint        = {2502.00837},
   archivePrefix = {arXiv},
   url           = {https://arxiv.org/abs/2502.00837}
@@ -62,9 +61,9 @@ As Natural Language Processing (NLP) models grow more complex and are deployed i
 
 ## Key Contributions
 
-- **Cross-Domain Analysis**: First systematic comparison of XNLP requirements across seven major application domains
+- **Cross-Domain Analysis**: A structured comparison of XNLP requirements, methods, metrics, and challenges across seven application domains
 - **Technique Taxonomy**: Hierarchical classification of explanation methods from traditional ML to LLMs
-- **Evaluation Framework**: Domain-specific evaluation requirements and standardized metrics
+- **Evaluation Framework**: A method-family comparison (scope, faithfulness evidence, cost) and a two-tier evaluation protocol separating shared technical metrics from domain-specific validation
 - **Practical Insights**: Empirical evidence on explanation effectiveness in real-world deployments
 
 ## Key Findings
@@ -83,9 +82,11 @@ Large language models present unique interpretability challenges:
 
 ### 4. Quantitative Evidence
 Empirical studies demonstrate measurable benefits of explainability:
-- RETAIN achieves AUC 0.8717 in heart failure prediction with full interpretability
-- Active learning with explanations achieves 88.5% work saved in systematic reviews
-- User trust in chatbots correlates strongly with perceived explanation quality
+- RETAIN reaches an AUC of 0.8705 for heart-failure prediction, on par with an unconstrained RNN baseline, while keeping its attention mechanism auditable
+- Bias-assessment tools agree with human reviewers at Cohen's kappa of 0.42 to 0.48
+- Rationale-supervised models on HateXplain reduce unintended bias toward target communities
+
+Sources for these figures are cited in the paper.
 
 ## Quick Start
 
@@ -105,6 +106,10 @@ xnlp-survey/
 ├── README.md                           # This file
 ├── LICENSE                             # CC BY 4.0 License
 ├── CITATION.cff                        # Citation metadata
+├── paper/
+│   ├── XNLP_Survey.pdf                 # Current preprint of the survey
+│   └── bibtex/
+│       └── references.bib              # Complete bibliography
 ├── code/
 │   ├── create_figures.py               # Generates Fig. 1 (taxonomy) and Fig. 2 (decision tree)
 │   └── requirements.txt                # Python dependencies (matplotlib, numpy)
@@ -114,7 +119,9 @@ xnlp-survey/
 │   │   ├── cross_domain_comparison.csv
 │   │   ├── domain_evaluation_requirements.csv
 │   │   ├── xnlp_applications_overview.csv
-│   │   └── evaluation_metrics.csv
+│   │   ├── evaluation_metrics.csv
+│   │   ├── method_comparison.csv
+│   │   └── papers_per_domain.csv
 │   ├── taxonomy/
 │   │   └── xnlp_taxonomy.json          # Hierarchical XNLP taxonomy
 │   └── resources/
