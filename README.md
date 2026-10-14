@@ -44,7 +44,7 @@ If you use this code or data, please cite **both** the paper and this code archi
 
 @software{mohammadi_xnlp_survey_2026,
   author    = {Mohammadi, Hadi and Bagheri, Robert A. and Giachanou, Anastasia and Oberski, Daniel L.},
-  title     = {Survey of Explainable NLP Applications},
+  title     = {Explainability in Practice: A Survey of Explainable NLP Across Various Domains},
   year      = {2026},
   publisher = {Zenodo},
   version   = {v1.0-thesis},
