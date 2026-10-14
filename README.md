@@ -17,7 +17,7 @@
 | **Title**        | Explainability in Practice: A Survey of Explainable NLP Across Various Domains |
 | **Authors**      | Hadi Mohammadi, Robert A. Bagheri, Anastasia Giachanou, Daniel L. Oberski |
 | **Affiliation**  | Utrecht University, The Netherlands |
-| **Status**       | Preprint |
+| **Status**       | Preprint; under review at the Journal of Information Science |
 | **arXiv**        | [2502.00837](https://arxiv.org/abs/2502.00837) |
 | **Code archive** | [10.5281/zenodo.20091832](https://doi.org/10.5281/zenodo.20091832) (this repository, snapshot v1.0-thesis) |
 
