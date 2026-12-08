@@ -6,7 +6,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2502.00837-b31b1b.svg)](https://arxiv.org/abs/2502.00837)
 [![License: CC-BY-4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-*A cross-domain survey of explainable NLP — from traditional ML to large language models.*
+*A cross-domain survey of explainable NLP, from traditional ML to large language models.*
 
 </div>
 
@@ -169,10 +169,10 @@ See [`data/resources/tools_and_datasets.json`](data/resources/tools_and_datasets
 
 Companion repositories applying explainable NLP from the same thesis:
 
-- [EvalMORAAL](https://github.com/mohammadi-hadi/EvalMORAAL) — interpretable chain-of-thought and LLM-as-judge evaluation of moral alignment
-- [cultural-moral-judgments-llms](https://github.com/mohammadi-hadi/cultural-moral-judgments-llms) — probing cultural variation in LLM moral judgments with WVS/PEW surveys
-- [Token-Replacement](https://github.com/mohammadi-hadi/Token-Replacement) — SHAP-guided token replacement on LLM-generated text
-- [Explainable_Annotations_Reliability](https://github.com/mohammadi-hadi/Explainable_Annotations_Reliability) — SHAP explanations vs. demographic persona-prompting for LLM annotation
+- [EvalMORAAL](https://github.com/mohammadi-hadi/EvalMORAAL): interpretable chain-of-thought and LLM-as-judge evaluation of moral alignment
+- [cultural-moral-judgments-llms](https://github.com/mohammadi-hadi/cultural-moral-judgments-llms): probing cultural variation in LLM moral judgments with WVS/PEW surveys
+- [Token-Replacement](https://github.com/mohammadi-hadi/Token-Replacement): SHAP-guided token replacement on LLM-generated text
+- [Explainable_Annotations_Reliability](https://github.com/mohammadi-hadi/Explainable_Annotations_Reliability): SHAP explanations vs. demographic persona-prompting for LLM annotation
 
 ## License
 
@@ -183,5 +183,5 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 
 ## Contact
 
-- **Hadi Mohammadi** — Utrecht University
+- **Hadi Mohammadi**, Utrecht University
 - Website: [mohammadi.cv](https://mohammadi.cv)
