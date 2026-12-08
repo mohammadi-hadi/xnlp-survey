@@ -1,6 +1,6 @@
 <div align="center">
 
-# Survey of Explainable NLP Applications
+# Explainability in Practice: A Survey of Explainable NLP Across Various Domains
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20091832.svg)](https://doi.org/10.5281/zenodo.20091832)
 [![arXiv](https://img.shields.io/badge/arXiv-2502.00837-b31b1b.svg)](https://arxiv.org/abs/2502.00837)
@@ -64,7 +64,7 @@ As Natural Language Processing (NLP) models grow more complex and are deployed i
 - **Cross-Domain Analysis**: A structured comparison of XNLP requirements, methods, metrics, and challenges across seven application domains
 - **Technique Taxonomy**: Hierarchical classification of explanation methods from traditional ML to LLMs
 - **Evaluation Framework**: A method-family comparison (scope, faithfulness evidence, cost) and a two-tier evaluation protocol separating shared technical metrics from domain-specific validation
-- **Practical Insights**: Empirical evidence on explanation effectiveness in real-world deployments
+- **Practical Insights**: Evidence from published studies on how explanations perform in deployed systems
 
 ## Key Findings
 
