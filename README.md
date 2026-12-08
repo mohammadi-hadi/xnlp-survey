@@ -171,7 +171,7 @@ Companion repositories applying explainable NLP from the same thesis:
 
 - [EvalMORAAL](https://github.com/mohammadi-hadi/EvalMORAAL): interpretable chain-of-thought and LLM-as-judge evaluation of moral alignment
 - [cultural-moral-judgments-llms](https://github.com/mohammadi-hadi/cultural-moral-judgments-llms): probing cultural variation in LLM moral judgments with WVS/PEW surveys
-- [Token-Replacement](https://github.com/mohammadi-hadi/Token-Replacement): SHAP-guided token replacement on LLM-generated text
+- [Token-Replacement](https://github.com/mohammadi-hadi/Token-Replacement): explainability-based (SHAP and LIME) token replacement on LLM-generated text
 - [Explainable_Annotations_Reliability](https://github.com/mohammadi-hadi/Explainable_Annotations_Reliability): SHAP explanations vs. demographic persona-prompting for LLM annotation
 
 ## License
